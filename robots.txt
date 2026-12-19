@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akstudypoint.pages.dev/sitemap.xml
