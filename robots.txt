@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
-Sitemap: https://akstudypoint.pages.dev/sitemap.xml
+Disallow: /admin.html
+Disallow: /admin-setup.html
+Sitemap: https://ak-study-point.pages.dev/sitemap.xml
